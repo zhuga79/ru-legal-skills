@@ -14,6 +14,9 @@ status: alpha
 last_legislative_update: "2026-05"
 domain_owner: TBD
 risk_level: medium
+ported_from: "AlsKozlov/ru-legal/packs/process-documents/skills/motion-evidence-collection"
+ported_at: null
+adaptation_category: A
 references:
   - { code: "АПК РФ", article: "66", title: "Истребование доказательств арбитражным судом" }
   - { code: "ГПК РФ", article: "57", title: "Истребование доказательств судом общей юрисдикции" }

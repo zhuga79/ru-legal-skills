@@ -1,6 +1,7 @@
 ---
 ported_from: nekommercheskie-organizacii/skills/grant
 ported_at: 2026-10-20
+adaptation_category: A
 name: grant
 description: >
   Локализация РФ. Квалификация и сопровождение гранта для АНО/фонда: в ГК термин «грант» не

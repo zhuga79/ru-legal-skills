@@ -7,8 +7,9 @@ description: >
   152-ФЗ ПДн, ст.426 публичный договор обязательные условия.
 argument-hint: "[path к draft Terms]"
 user_invocable: true
-ported_at: 2026-05-20
-adaptation_category: D
+ported_from: "AlsKozlov/ru-legal/packs/consumer-product/skills/terms-review"
+ported_at: null
+adaptation_category: A
 last_legislative_update: "2026-05"  # auto-added 2026-05-26
 ---
 

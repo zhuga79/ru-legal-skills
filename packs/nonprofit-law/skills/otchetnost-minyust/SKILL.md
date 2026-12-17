@@ -1,6 +1,7 @@
 ---
 ported_from: nekommercheskie-organizacii/skills/otchetnost-minyust
 ported_at: 2026-10-20
+adaptation_category: A
 name: otchetnost-minyust
 description: >
   Локализация РФ. Годовая отчётность АНО/фонда перед Минюстом (ст. 32 ФЗ от 12.01.1996 № 7-ФЗ):

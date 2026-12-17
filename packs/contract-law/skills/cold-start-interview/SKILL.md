@@ -8,6 +8,8 @@ description: >
   который должен запускаться на свежей установке.
 argument-hint: "[--redo для re-run на сконфигурированном плагине] [--check-integrations только проверка MCP] [--side sell|purchase для re-run только playbook одной стороны] [--quick для 2-минутного minimum setup]"
 user_invocable: true
+ported_from: "commercial-legal/cold-start-interview"
+ported_at: null
 adaptation_category: B
 inspired_by: commercial-legal/cold-start-interview
 last_legislative_update: "2026-05"  # auto-added 2026-05-26

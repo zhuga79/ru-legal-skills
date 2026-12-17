@@ -7,8 +7,9 @@ description: >
   ВНП-доначисления — 1.5 trillion руб/год по всей РФ.
 argument-hint: "[path к акту проверки]"
 user_invocable: true
-ported_at: 2026-05-19
-adaptation_category: D
+ported_from: "AlsKozlov/ru-legal/packs/tax-law/skills/tax-audit-response"
+ported_at: null
+adaptation_category: A
 last_legislative_update: "2026-05"  # auto-added 2026-05-26
 ---
 

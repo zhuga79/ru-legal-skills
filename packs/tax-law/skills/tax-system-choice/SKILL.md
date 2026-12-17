@@ -6,8 +6,9 @@ description: >
   Лимиты, ограничения, transitions, налоговые льготы.
 argument-hint: "[тип бизнеса + параметры]"
 user_invocable: true
-ported_at: 2026-05-19
-adaptation_category: D
+ported_from: "AlsKozlov/ru-legal/packs/tax-law/skills/tax-system-choice"
+ported_at: null
+adaptation_category: A
 last_legislative_update: "2026-08"
 ---
 

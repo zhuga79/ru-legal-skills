@@ -8,9 +8,9 @@ description: >
   иностранцев из недружественных, ст.431.2 / 406.1 ГК для R&W / indemnity.
 argument-hint: "[path к SPA / описание сделки]"
 user_invocable: true
-ported_from: null  # RU-unique
-ported_at: 2026-05-19
-adaptation_category: D  # RU-unique
+ported_from: "AlsKozlov/ru-legal/packs/corporate-law/skills/share-deal-review"
+ported_at: null
+adaptation_category: A
 last_legislative_update: "2026-05"  # auto-added 2026-05-26
 ---
 

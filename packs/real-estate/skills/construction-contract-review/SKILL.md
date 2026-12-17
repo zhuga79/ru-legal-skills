@@ -8,8 +8,9 @@ description: >
   субподрядчиков (ст.706).
 argument-hint: "[path к договору]"
 user_invocable: true
-ported_at: 2026-05-19
-adaptation_category: D
+ported_from: "AlsKozlov/ru-legal/packs/real-estate/skills/construction-contract-review"
+ported_at: null
+adaptation_category: A
 last_legislative_update: "2026-05"  # auto-added 2026-05-26
 ---
 

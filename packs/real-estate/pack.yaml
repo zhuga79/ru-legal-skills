@@ -37,47 +37,56 @@ skills:
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/real-estate/skills/cold-start-interview
   - id: customize
     path: skills/customize/SKILL.md
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/real-estate/skills/customize
   - id: ddu-review
     path: skills/ddu-review/SKILL.md
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/real-estate/skills/ddu-review
     note: "Killer skill — Договор долевого участия 214-ФЗ"
   - id: lease-commercial
     path: skills/lease-commercial/SKILL.md
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/real-estate/skills/lease-commercial
   - id: lease-residential
     path: skills/lease-residential/SKILL.md
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/real-estate/skills/lease-residential
   - id: cadastre-check
     path: skills/cadastre-check/SKILL.md
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/real-estate/skills/cadastre-check
   - id: encumbrance-analysis
     path: skills/encumbrance-analysis/SKILL.md
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/real-estate/skills/encumbrance-analysis
   - id: purchase-sale-review
     path: skills/purchase-sale-review/SKILL.md
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/real-estate/skills/purchase-sale-review
   - id: construction-contract-review
     path: skills/construction-contract-review/SKILL.md
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/real-estate/skills/construction-contract-review
 
 profile:
   template: PROFILE.md

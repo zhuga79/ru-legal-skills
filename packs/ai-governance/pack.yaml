@@ -91,6 +91,7 @@ skills:
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/ai-governance/skills/deployment-review
     note: "RU-unique — pre-deployment review AI system перед production"
 
   - id: training-data-review
@@ -98,6 +99,7 @@ skills:
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/ai-governance/skills/training-data-review
     note: "RU-unique — review training data на compliance (152-ФЗ ПДн, авторские, sensitive)"
 
   - id: user-disclosure-check
@@ -105,6 +107,7 @@ skills:
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/ai-governance/skills/user-disclosure-check
     note: "RU-unique — проверка обязательных disclosures пользователям об AI usage"
 
 profile:

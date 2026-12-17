@@ -1,6 +1,7 @@
 ---
 ported_from: regulyatornyj-monitoring/skills/sroki-obsuzhdeniya
 ported_at: 2026-10-20
+adaptation_category: A
 last_legislative_update: "2026-09"
 user_invocable: true
 name: sroki-obsuzhdeniya

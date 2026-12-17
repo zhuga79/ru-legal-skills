@@ -1,6 +1,7 @@
 ---
 ported_from: vedenie-del/skills/portfel
 ported_at: 2026-10-20
+adaptation_category: B
 name: portfel
 description: >
   Локализация РФ. Сводка портфеля дел: что горит по срокам в ближайшие 14, 30 и 60 дней, какие

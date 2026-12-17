@@ -8,8 +8,9 @@ description: >
   НДС-цепочках через АСК НДС-2, НДС на УСН (реформа 2025-2026).
 argument-hint: "[конкретный вопрос или сценарий]"
 user_invocable: true
-ported_at: 2026-05-19
-adaptation_category: D
+ported_from: "AlsKozlov/ru-legal/packs/tax-law/skills/vat-analysis"
+ported_at: null
+adaptation_category: B
 last_legislative_update: "2026-08"
 ---
 

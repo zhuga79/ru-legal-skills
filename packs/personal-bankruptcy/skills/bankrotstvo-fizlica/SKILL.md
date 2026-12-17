@@ -22,6 +22,7 @@ version: 1.0.0
 status: alpha
 adaptation_category: D
 ported_from: null
+ported_at: null
 last_legislative_update: "2026-08"
 risk_level: high
 

@@ -8,7 +8,9 @@ description: >
 argument-hint: "<path-to-contract> [--side=заказчик|поставщик|both] [--contract-type=supply|service|nda|lease|license]"
 last_legislative_update: "2026-11"
 user_invocable: true
-adaptation_category: C
+ported_from: "AlsKozlov/ru-legal/packs/contract-law/skills/contract-review"
+ported_at: null
+adaptation_category: A
 required_tools: []
 optional_tools:
   - pravo.search_npa

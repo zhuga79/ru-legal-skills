@@ -6,8 +6,9 @@ description: >
   (с 2022) — публичный реестр бенефициаров; ст.93.3 НК — декларация ФНС.
 argument-hint: "[ИНН юр.лица]"
 user_invocable: true
-ported_at: 2026-05-19
-adaptation_category: D
+ported_from: "AlsKozlov/ru-legal/packs/compliance-aml/skills/beneficial-owner-check"
+ported_at: null
+adaptation_category: A
 last_legislative_update: "2026-05"  # auto-added 2026-05-26
 ---
 

@@ -15,6 +15,9 @@ status: alpha
 last_legislative_update: "2026-05"
 domain_owner: TBD
 risk_level: medium
+ported_from: "regulatory-legal/reg-feed-watcher"
+ported_at: "2026-05-20"
+adaptation_category: B
 references:
   - { code: "ФЗ-149", title: "Об информации, информационных технологиях и о защите информации" }
   - { code: "Указ Президента", number: "763", year: "1996", title: "О порядке опубликования НПА" }

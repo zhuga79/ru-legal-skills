@@ -38,12 +38,14 @@ skills:
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/compliance-aml/skills/cold-start-interview
 
   - id: policy-115fz
     path: skills/policy-115fz/SKILL.md
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/compliance-aml/skills/policy-115fz
     note: "Правила внутреннего контроля (ПВК) по 115-ФЗ — основной документ"
 
   - id: beneficial-owner-check
@@ -51,24 +53,28 @@ skills:
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/compliance-aml/skills/beneficial-owner-check
 
   - id: kyc-procedure
     path: skills/kyc-procedure/SKILL.md
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/compliance-aml/skills/kyc-procedure
 
   - id: transaction-monitoring
     path: skills/transaction-monitoring/SKILL.md
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/compliance-aml/skills/transaction-monitoring
 
   - id: sanctions-screening
     path: skills/sanctions-screening/SKILL.md
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/compliance-aml/skills/sanctions-screening
     note: "Killer area post-2022 — multi-jurisdictional check"
 
   - id: pep-screening
@@ -76,12 +82,14 @@ skills:
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/compliance-aml/skills/pep-screening
 
   - id: sar-submission
     path: skills/sar-submission/SKILL.md
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/compliance-aml/skills/sar-submission
     note: "Подача СПО в Росфинмониторинг"
 
   - id: customize
@@ -89,6 +97,7 @@ skills:
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/compliance-aml/skills/customize
 
 profile:
   template: PROFILE.md

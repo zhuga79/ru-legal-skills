@@ -1,6 +1,7 @@
 ---
 ported_from: sudebnyj-process/skills/sudebnye-rashody
 ported_at: 2026-10-20
+adaptation_category: A
 last_legislative_update: "2026-09"
 user_invocable: true
 name: sudebnye-rashody

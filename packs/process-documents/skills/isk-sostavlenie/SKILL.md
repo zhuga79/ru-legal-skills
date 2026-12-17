@@ -1,6 +1,7 @@
 ---
 ported_from: sudebnyj-process/skills/isk-sostavlenie
 ported_at: 2026-10-20
+adaptation_category: B
 last_legislative_update: "2026-09"
 name: isk-sostavlenie
 description: >

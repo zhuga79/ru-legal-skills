@@ -6,9 +6,9 @@ description: >
   открытые проверки / споры, outside-консультанты, risk posture.
 argument-hint: "[optional: section]"
 user_invocable: true
-ported_from: null
-ported_at: 2026-05-19
-adaptation_category: D
+ported_from: "AlsKozlov/ru-legal/packs/tax-law/skills/cold-start-interview"
+ported_at: null
+adaptation_category: B
 last_legislative_update: "2026-08"
 ---
 

@@ -44,12 +44,14 @@ skills:
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/consumer-product/skills/terms-review
     note: "RU-unique — review terms of service / EULA"
   - id: return-policy-review
     path: skills/return-policy-review/SKILL.md
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/consumer-product/skills/return-policy-review
     note: "RU-unique — политика возврата по ЗЗПП ст.18 + ст.25"
 
 profile:

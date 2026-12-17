@@ -7,8 +7,9 @@ description: >
   где можно changeти решение до суда.
 argument-hint: "[path к решению ИФНС]"
 user_invocable: true
-ported_at: 2026-05-19
-adaptation_category: D
+ported_from: "AlsKozlov/ru-legal/packs/tax-law/skills/pre-trial-appeal"
+ported_at: null
+adaptation_category: A
 last_legislative_update: "2026-05"  # auto-added 2026-05-26
 ---
 

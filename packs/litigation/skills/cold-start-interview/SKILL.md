@@ -7,6 +7,8 @@ description: >
   "перенастрой litigation profile".
 argument-hint: "[--redo] [--check-integrations] [--quick]"
 user_invocable: true
+ported_from: "litigation-legal/cold-start-interview"
+ported_at: null
 adaptation_category: B
 inspired_by: litigation-legal/cold-start-interview
 last_legislative_update: "2026-05"  # auto-added 2026-05-26

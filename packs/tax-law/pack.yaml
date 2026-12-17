@@ -43,6 +43,7 @@ skills:
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/tax-law/skills/cold-start-interview
     note: "RU-unique cold-start для налогового профиля"
 
   - id: tax-system-choice
@@ -50,6 +51,7 @@ skills:
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/tax-law/skills/tax-system-choice
     note: "RU-unique — ОСНО / УСН / ЕСХН / АУСН / ПСН / НПД analysis"
 
   - id: vat-analysis
@@ -57,6 +59,7 @@ skills:
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/tax-law/skills/vat-analysis
     note: "RU-unique — НДС compliance + возмещение"
 
   - id: tax-audit-response
@@ -64,6 +67,7 @@ skills:
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/tax-law/skills/tax-audit-response
     note: "Killer skill — ответ на акт камеральной/выездной налоговой проверки"
 
   - id: pre-trial-appeal
@@ -71,6 +75,7 @@ skills:
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/tax-law/skills/pre-trial-appeal
     note: "RU-unique — досудебное обжалование ст.138-140 НК (обязательная стадия)"
 
   - id: transfer-pricing
@@ -78,6 +83,7 @@ skills:
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/tax-law/skills/transfer-pricing
     note: "RU-unique — Раздел V.1 НК + уведомление о контролируемых сделках"
 
   - id: fns-correspondence
@@ -85,6 +91,7 @@ skills:
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/tax-law/skills/fns-correspondence
     note: "Ответы на требования / запросы ФНС"
 
   - id: arbitration-tax-disputes
@@ -92,6 +99,7 @@ skills:
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/tax-law/skills/arbitration-tax-disputes
     note: "RU-unique — налоговые споры в АС (after досудебный stage)"
 
   - id: customize
@@ -99,6 +107,7 @@ skills:
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/tax-law/skills/customize
 
 agents:
   # tax-deadline-watcher (Phase 2)

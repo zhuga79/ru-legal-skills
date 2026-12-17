@@ -1,6 +1,7 @@
 ---
 ported_from: ispolnitelnoe-proizvodstvo/skills/cold-start-interview-ip
 ported_at: 2026-10-20
+adaptation_category: A
 name: cold-start-interview-ip
 description: >
   Локализация РФ. Cold-start-интервью плагина «исполнительное производство»: на чьей стороне

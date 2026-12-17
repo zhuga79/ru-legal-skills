@@ -1,6 +1,7 @@
 ---
 ported_from: obrazovatelnoe-pravo/skills/customize-op
 ported_at: 2026-10-20
+adaptation_category: B
 name: customize-op
 description: >
   Локализация РФ. Управляемая настройка профиля практики по образовательному праву — изменить

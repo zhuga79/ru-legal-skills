@@ -1,6 +1,7 @@
 ---
 ported_from: sudebnyj-process/skills/vid-proizvodstva
 ported_at: 2026-10-20
+adaptation_category: A
 last_legislative_update: "2026-09"
 user_invocable: true
 name: vid-proizvodstva

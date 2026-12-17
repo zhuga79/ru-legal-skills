@@ -1,6 +1,7 @@
 ---
 ported_from: intellektualnaya-sobstvennost/skills/priem-razrabotki
 ported_at: 2026-10-20
+adaptation_category: A
 last_legislative_update: "2026-09"
 name: priem-razrabotki
 description: >

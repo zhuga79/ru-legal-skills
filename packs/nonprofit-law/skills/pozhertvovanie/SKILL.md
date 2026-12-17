@@ -1,6 +1,7 @@
 ---
 ported_from: nekommercheskie-organizacii/skills/pozhertvovanie
 ported_at: 2026-10-20
+adaptation_category: A
 name: pozhertvovanie
 description: >
   Локализация РФ. Договор пожертвования (ст. 582 ГК) как форма фандрайзинга АНО/фонда:

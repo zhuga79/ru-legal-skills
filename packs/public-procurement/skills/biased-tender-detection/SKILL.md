@@ -7,8 +7,9 @@ description: >
   ФАС / skip).
 argument-hint: "[номер закупки или path к документации]"
 user_invocable: true
-ported_at: 2026-05-19
-adaptation_category: D
+ported_from: "AlsKozlov/ru-legal/packs/public-procurement/skills/biased-tender-detection"
+ported_at: null
+adaptation_category: A
 last_legislative_update: "2026-05"  # auto-added 2026-05-26
 ---
 

@@ -1,6 +1,7 @@
 ---
 ported_from: nekommercheskie-organizacii/skills/organy-i-resheniya
 ported_at: 2026-10-20
+adaptation_category: A
 name: organy-i-resheniya
 description: >
   Локализация РФ. Подготовка и проверка решений органов управления АНО/фонда: компетенция

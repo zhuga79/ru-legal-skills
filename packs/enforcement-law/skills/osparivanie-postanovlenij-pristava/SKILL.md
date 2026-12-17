@@ -1,6 +1,7 @@
 ---
 ported_from: ispolnitelnoe-proizvodstvo/skills/osparivanie-postanovlenij-pristava
 ported_at: 2026-10-20
+adaptation_category: A
 name: osparivanie-postanovlenij-pristava
 description: >
   Локализация РФ. Ядровой скилл плагина «исполнительное производство»: сборка проекта

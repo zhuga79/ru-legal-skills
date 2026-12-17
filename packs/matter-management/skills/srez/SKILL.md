@@ -1,6 +1,7 @@
 ---
 ported_from: vedenie-del/skills/srez
 ported_at: 2026-10-20
+adaptation_category: B
 name: srez
 description: >
   Локализация РФ. Бриф по одному делу: кто стороны, в чём суть, что происходило, что горит,

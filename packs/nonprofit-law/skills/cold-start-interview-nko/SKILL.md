@@ -1,6 +1,7 @@
 ---
 ported_from: nekommercheskie-organizacii/skills/cold-start-interview-nko
 ported_at: 2026-10-20
+adaptation_category: A
 name: cold-start-interview-nko
 description: >
   Локализация РФ. Cold-start-интервью плагина «некоммерческие организации»: вид организации

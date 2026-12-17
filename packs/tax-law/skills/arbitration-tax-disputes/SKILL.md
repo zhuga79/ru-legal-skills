@@ -7,8 +7,9 @@ description: >
   по другим категориям; за последние годы коэффициент ухудшается для бизнеса).
 argument-hint: "[matter context — решение УФНС]"
 user_invocable: true
-ported_at: 2026-05-19
-adaptation_category: D
+ported_from: "AlsKozlov/ru-legal/packs/tax-law/skills/arbitration-tax-disputes"
+ported_at: null
+adaptation_category: A
 last_legislative_update: "2026-05"  # auto-added 2026-05-26
 ---
 

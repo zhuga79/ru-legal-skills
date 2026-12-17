@@ -1,6 +1,7 @@
 ---
 ported_from: vedenie-del/skills/delo
 ported_at: 2026-10-20
+adaptation_category: A
 name: delo
 description: >
   Локализация РФ. Ведение дел: создать дело, показать список, переключиться, закрыть или

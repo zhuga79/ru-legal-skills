@@ -8,8 +8,9 @@ description: >
   fine; ст.4.5 сроки давности; ст.2.9 малозначительность.
 argument-hint: "[path к протоколу или описание ситуации]"
 user_invocable: true
-ported_at: 2026-05-19
-adaptation_category: D
+ported_from: "AlsKozlov/ru-legal/packs/administrative-law/skills/koap-violation-response"
+ported_at: null
+adaptation_category: A
 last_legislative_update: "2026-05"  # auto-added 2026-05-26
 ---
 

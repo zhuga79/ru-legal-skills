@@ -46,6 +46,7 @@ skills:
     user_invocable: true
     portability: A
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/contract-law/skills/contract-review
     argument_hint: "<path-to-contract> [--side=buyer|seller|both]"
 
   - id: nda-draft
@@ -53,6 +54,7 @@ skills:
     user_invocable: true
     portability: A
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/contract-law/skills/nda-draft
     argument_hint: "[--side=disclosing|receiving|mutual] [--counterparty=NAME]"
 
   - id: escalation-flagger

@@ -30,45 +30,53 @@ skills:
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/administrative-law/skills/cold-start-interview
   - id: customize
     path: skills/customize/SKILL.md
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/administrative-law/skills/customize
   - id: koap-violation-response
     path: skills/koap-violation-response/SKILL.md
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/administrative-law/skills/koap-violation-response
     note: "Killer skill — ответ на протокол об админ.правонарушении"
   - id: inspection-preparation
     path: skills/inspection-preparation/SKILL.md
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/administrative-law/skills/inspection-preparation
   - id: inspection-defense
     path: skills/inspection-defense/SKILL.md
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/administrative-law/skills/inspection-defense
     note: "Действия compания при проведении проверки"
   - id: administrative-appeal
     path: skills/administrative-appeal/SKILL.md
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/administrative-law/skills/administrative-appeal
     note: "Обжалование постановления (10 дней) и решения (10 дней дальше)"
   - id: statute-of-limitations-check
     path: skills/statute-of-limitations-check/SKILL.md
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/administrative-law/skills/statute-of-limitations-check
     note: "Проверка сроков давности по ст.4.5 КоАП — может отменить дело"
   - id: fines-calculator
     path: skills/fines-calculator/SKILL.md
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/administrative-law/skills/fines-calculator
 
 profile:
   template: PROFILE.md

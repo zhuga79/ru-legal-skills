@@ -1,6 +1,7 @@
 ---
 ported_from: nekommercheskie-organizacii/skills/celevoj-kapital
 ported_at: 2026-10-20
+adaptation_category: A
 name: celevoj-kapital
 description: >
   Локализация РФ. Целевой капитал НКО (ФЗ от 30.12.2006 № 275-ФЗ): тяжёлая конструкция,

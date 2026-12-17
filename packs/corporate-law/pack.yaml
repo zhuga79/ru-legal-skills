@@ -126,6 +126,7 @@ skills:
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/corporate-law/skills/share-deal-review
     note: "RU-unique — сделки с долями ООО (ст.21 ФЗ-14 — нотариус!) и акциями АО"
 
   - id: corporate-meeting-prep
@@ -133,6 +134,7 @@ skills:
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/corporate-law/skills/corporate-meeting-prep
     note: "RU-unique — подготовка ОСУ / ОСА / СД (повестка, уведомления, кворум, голосование)"
 
 

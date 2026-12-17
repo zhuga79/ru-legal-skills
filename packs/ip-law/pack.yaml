@@ -124,6 +124,7 @@ skills:
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/ip-law/skills/rospatent-application
     note: "RU-unique — подача заявки на ТЗ / изобретение / ПО / БД в Роспатент / ФИПС"
 
   - id: domain-dispute
@@ -131,6 +132,7 @@ skills:
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/ip-law/skills/domain-dispute
     note: "RU-unique — споры по доменам .RU/.РФ через АДР KЦ + СИП"
 
 

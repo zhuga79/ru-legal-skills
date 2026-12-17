@@ -155,6 +155,7 @@ skills:
     user_invocable: true
     portability: D  # written from scratch, no Anthropic equivalent
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/labor-law/skills/trudovaya-inspeksiya-response
     note: "RU-unique — ответ на проверку Государственной инспекции труда / Роструда"
 
 

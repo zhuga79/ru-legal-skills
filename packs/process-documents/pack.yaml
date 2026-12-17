@@ -40,7 +40,7 @@ skills:
     user_invocable: true
     portability: B
     from_anthropic: true
-    ported_from: litigation-legal/motion-evidence-collection
+    ported_from: AlsKozlov/ru-legal/packs/process-documents/skills/motion-evidence-collection
 
 profile:
   template: PROFILE.md

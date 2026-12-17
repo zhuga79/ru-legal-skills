@@ -8,9 +8,9 @@ description: >
   обжалование, штрафы КоАП ст.5.27, 5.27.1.
 argument-hint: "[path к запросу / решению о проверке]"
 user_invocable: true
-ported_from: null  # Written from scratch — РФ-unique
-ported_at: 2026-05-19
-adaptation_category: D  # RU-unique skill
+ported_from: "AlsKozlov/ru-legal/packs/labor-law/skills/trudovaya-inspeksiya-response"
+ported_at: null
+adaptation_category: A
 last_legislative_update: "2026-05"  # auto-added 2026-05-26
 ---
 

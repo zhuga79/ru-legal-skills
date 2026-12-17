@@ -7,8 +7,9 @@ description: >
   parties в client base = automatic freeze + report.
 argument-hint: "[name / ИНН / address для screening]"
 user_invocable: true
-ported_at: 2026-05-19
-adaptation_category: D
+ported_from: "AlsKozlov/ru-legal/packs/compliance-aml/skills/sanctions-screening"
+ported_at: null
+adaptation_category: A
 last_legislative_update: "2026-05"  # auto-added 2026-05-26
 ---
 

@@ -1,6 +1,7 @@
 ---
 ported_from: obrazovatelnoe-pravo/skills/celevoj-dogovor
 ported_at: 2026-10-20
+adaptation_category: A
 name: celevoj-dogovor
 description: >
   Локализация РФ. Проверка договора о целевом обучении (ст. 56, 71.1, 71.2 ФЗ от 29.12.2012

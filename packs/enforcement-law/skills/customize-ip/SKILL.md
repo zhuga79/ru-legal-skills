@@ -1,6 +1,7 @@
 ---
 ported_from: ispolnitelnoe-proizvodstvo/skills/customize-ip
 ported_at: 2026-10-20
+adaptation_category: C
 name: customize-ip
 description: >
   Локализация РФ. Управляемая настройка профиля практики по исполнительному производству —

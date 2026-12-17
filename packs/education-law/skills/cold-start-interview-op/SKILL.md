@@ -1,6 +1,7 @@
 ---
 ported_from: obrazovatelnoe-pravo/skills/cold-start-interview-op
 ported_at: 2026-10-20
+adaptation_category: A
 name: cold-start-interview-op
 description: >
   Локализация РФ. Cold-start-интервью плагина «образовательное право»: на чьей стороне работаем

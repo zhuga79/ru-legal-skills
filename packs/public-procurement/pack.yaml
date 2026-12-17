@@ -41,12 +41,14 @@ skills:
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/public-procurement/skills/cold-start-interview
 
   - id: tender-documentation-review
     path: skills/tender-documentation-review/SKILL.md
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/public-procurement/skills/tender-documentation-review
     note: "Killer skill — анализ тендерной документации"
 
   - id: tender-eligibility-check
@@ -54,24 +56,28 @@ skills:
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/public-procurement/skills/tender-eligibility-check
 
   - id: proposal-draft-tech
     path: skills/proposal-draft-tech/SKILL.md
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/public-procurement/skills/proposal-draft-tech
 
   - id: proposal-draft-price
     path: skills/proposal-draft-price/SKILL.md
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/public-procurement/skills/proposal-draft-price
 
   - id: biased-tender-detection
     path: skills/biased-tender-detection/SKILL.md
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/public-procurement/skills/biased-tender-detection
     note: "Detection 'заточенных' тендеров под конкретного поставщика"
 
   - id: fas-complaint-draft
@@ -79,6 +85,7 @@ skills:
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/public-procurement/skills/fas-complaint-draft
     note: "Жалоба в ФАС на нарушения 44-ФЗ"
 
   - id: rnp-check
@@ -86,6 +93,7 @@ skills:
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/public-procurement/skills/rnp-check
     note: "Проверка контрагента в Реестре недобросовестных поставщиков"
 
   - id: customize
@@ -93,6 +101,7 @@ skills:
     user_invocable: true
     portability: D
     from_anthropic: false
+    ported_from: AlsKozlov/ru-legal/packs/public-procurement/skills/customize
 
 agents:
   # tender-watcher (Phase 2) — мониторинг новых тендеров по subscription
